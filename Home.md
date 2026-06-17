@@ -1,0 +1,6 @@
+# Welcome to the neighbourhood-solar wiki!
+
+Mostly this will just be related links and/or ideas.
+
+Links we've been given
+* https://www.thepocket.ca/pocketchangeproject
