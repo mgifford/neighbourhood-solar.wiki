@@ -7,3 +7,7 @@ Links we've been given:
 * https://olysol.org
 * https://www.ethex.org.uk
 * https://selbstbau.solar
+* https://solarunitedneighbors.org
+* https://www.orec.ca
+
+
