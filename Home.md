@@ -2,7 +2,8 @@
 
 Mostly this will just be related links and/or ideas.
 
-Links we've been given
+Links we've been given:
 * https://www.thepocket.ca/pocketchangeproject
-* https://olysol.org/
-* https://www.ethex.org.uk/
+* https://olysol.org
+* https://www.ethex.org.uk
+* https://selbstbau.solar
