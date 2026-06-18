@@ -13,6 +13,12 @@ Links that have come up since we posted this:
 * https://albertaev.ca/bidirectional-ev-charging-in-canada/
 * https://ocrap.net
 * https://www.volts.wtf
+* https://ottawasouthecoactionnetwork.squarespace.com
+* https://www.lvprenewables.ie/how-community-solar-projects-help-irelands-renewable-energy-future
+* https://blog.retrofitdublin.ie/community-solar-ireland-sress-savings-guide/
+* https://energyasicit.ca/solarPVpaper2
+* https://energyasicit.ca/EnergyVision/
+
 
 
 
