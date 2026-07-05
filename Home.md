@@ -19,6 +19,9 @@ Links that have come up since we posted this:
 * https://blog.retrofitdublin.ie/community-solar-ireland-sress-savings-guide/
 * https://energyasicit.ca/solarPVpaper2
 * https://energyasicit.ca/EnergyVision/
+* https://energyneighbour.ca/how-it-works/
+
+
 
 
 
