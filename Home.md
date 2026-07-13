@@ -21,7 +21,8 @@ Links that have come up since we posted this:
 * https://energyasicit.ca/EnergyVision/
 * https://energyneighbour.ca/
 * https://www.nesta.org.uk/project-updates/increasing-heat-pump-visibility-through-public-signs/
-
+* https://electrify613.ca
+* https://www.ferncomfort.ca/
 
 
 
