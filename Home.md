@@ -23,6 +23,6 @@ Links that have come up since we posted this:
 * https://www.nesta.org.uk/project-updates/increasing-heat-pump-visibility-through-public-signs/
 * https://electrify613.ca
 * https://www.ferncomfort.ca/
-
+* https://sunroof.withgoogle.com/
 
 
