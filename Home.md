@@ -25,4 +25,5 @@ Links that have come up since we posted this:
 * https://www.ferncomfort.ca/
 * https://sunroof.withgoogle.com/
 * https://sunflowers-energy.com/google-project-sunroof/
+* https://hydroottawa.com/en/residential/savings-incentives/clean-energy-home/solar-panels
 
