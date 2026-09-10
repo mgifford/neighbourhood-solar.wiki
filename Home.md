@@ -42,3 +42,6 @@
 ## 7. Toronto Municipal Benchmarks & Policy Comparison
 * [SolarTO Resources (City of Toronto)](https://www.toronto.ca/services-payments/water-environment/net-zero-homes-buildings/solar-to/solar-resources/) – Toronto's official solar potential mapping and permit support portal.
 * [Toronto Hydro Cleantech Directory](https://www.torontohydro.com/savings-sustainability/cleantech-services-directory) – Utility-vetted directory for clean energy solutions and contractors.
+
+## 8. Others
+* [Climate Mayors & Data Centers](https://www.climatemayors.org/data-centers)
